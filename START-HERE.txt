@@ -1,0 +1,19 @@
+GHOULBOX NIGHTFALL    /    RC5 PUBLIC BETA
+A dungeon/fantasy synth instrument for Decent Sampler
+
+1. Extract the outer ZIP. Keep the .dslibrary file intact.
+2. Open Decent Sampler 1.27 or later and use File > Load to select
+   GHOULBOX-Nightfall-RC5.dslibrary. On iOS, you can also share the
+   .dslibrary from Files to Decent Sampler.
+3. Try 06 Crypt Pad or open Nightfall Layers and select 70 Devil’s
+   Backbone. Use MIX to balance the banjo, pad, wind and drone.
+
+Download the free player at https://www.decentsamples.com/product/decent-sampler-plugin/
+This library runs inside Decent Sampler. No FM-1 hardware is needed.
+Keep previous versions for old sessions. Test saving and reopening a
+session in your host before relying on this beta in an existing project.
+
+The PDF covers the controls and all 75 presets. For the editable project
+and build instructions, extract Nightfall-RC5-Source.zip and read README.txt.
+Keep the instrument, source and notices together when redistributing.
+https://ghoulbox.messy.quest/nightfall/

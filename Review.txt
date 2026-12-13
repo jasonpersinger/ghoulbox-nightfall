@@ -1,0 +1,38 @@
+GHOULBOX NIGHTFALL   /   RC5   /   RELEASE REVIEW
+
+This is the free RC5 public beta. No on-device Decent Sampler playback or host
+session recall was available during the build. Keep RC4 for old projects.
+
+FILES
+The full bank has 75 presets, 11 categories and 12 MIX presets.
+The small edition contains only 70–75 with the same mappings and audio.
+All 889 previous instrument WAVs are unchanged. RC5 adds 336 modeled
+takes, for 1,225 instrument samples plus four reverb responses.
+The definitions for 01–59 match RC4. The starting levels on 60–65
+changed. Presets 66–69 now rotate picks. Numbers 70–75 are new.
+
+CHECKS
+Both archives passed integrity checks. The complete bank passed
+sample reference, length, artwork, MIDI range and routing checks.
+The 561 looped WAVs have identical values at the loop start and end
+indices on both channels. This does not prove every loop sounds smooth.
+The 548 simulated five-note dry chords peaked at 0.842 or less on a
+scale of 0 to 1. The test omits effects, host processing and sustain
+pedal buildup. The checks on UI pages and the four Space choices
+evaluate the XML. Actual screen refresh and sound still need testing.
+
+DEVICE TEST
+1. Load the full bank from a fresh local download. Check 06 and 70
+   for a moving waveform and release tails. Switch to 75 while playing.
+2. On 71, play one note repeatedly at velocity 70, then 95.
+   Check for gaps and abrupt level changes. Solo each MIX layer in turn.
+3. On 73, choose Room, Spring, Hall and Cathedral. Size and Damp
+   should move and the Reverb amount should stay put.
+4. On 74, with ARP off, play 36, 38 and 45 against held 50 and 57.
+   The TOMB dial should affect the drums alone.
+5. Save the host session with a changed MIX and SPACE setting, close
+   the host and reopen the session. Check recall, audio and CPU load.
+6. Compare 60–65 to the solo sounds and check long stacked chords.
+
+DISTRIBUTION NOTES
+See NOTICE.txt and LICENSE in this source archive.

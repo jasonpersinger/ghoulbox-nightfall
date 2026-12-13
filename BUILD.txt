@@ -1,0 +1,43 @@
+GHOULBOX NIGHTFALL   /   RC5   /   BUILD KIT
+
+This archive is for editing the instrument. To play it, use the full
+.dslibrary or the six-preset edition in Decent Sampler 1.27 or later.
+Read changes.txt for the new presets and Review.txt for checks and limitations.
+
+The rc5 folder holds the Nightfall changes. The src folder contains the
+supplied GHOULBOX / Felucca engine source for reference and the fonts
+used for the panel artwork. See src/LICENSING.md and src/LICENSE.
+The firmware does not run in Decent Sampler. The instrument uses sampled
+audio from the earlier bank and modeled plucks generated in takes.py.
+
+BUILD
+Use a new directory for each build. Put a copy of the full released
+GHOULBOX-Nightfall-RC5.dslibrary in out, then run the commands below
+from the extracted project root. restore.py reconstructs the RC4 input
+from unchanged members plus the small delta directory. If you have
+GHOULBOX-Nightfall-RC4.dslibrary instead, put it in out and skip restore.py.
+The build writes new RC5 files in out. Keep distribution copies elsewhere.
+
+Python 3.11+ and Node.js with npm are needed for a full rebuild.
+Use a virtual environment, then run the following.
+
+cd rc5
+python -m pip install numpy==2.3.5 scipy==1.17.0 Pillow reportlab PyMuPDF
+npm install --no-save @napi-rs/canvas@0.1.100
+python restore.py
+python takes.py
+python polish.py
+python build.py
+python check.py
+python soundcheck.py
+python panels.py
+node render.cjs
+python guide.py
+python guidecheck.py ../out
+
+Start with scenes.json to adjust the new patches. Each entry contains
+the display title, four lists of source ID, label and linear gain, then
+the space, wet control, attack, release, chorus, delay and cutoff.
+Update the corresponding descriptions and playing examples when editing.
+The rebuild targets the same sounds and settings. ZIP metadata, PDF dates,
+compression and rendering can differ across platforms.

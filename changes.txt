@@ -1,0 +1,20 @@
+NIGHTFALL RC5   /   SIX NEW LAYERS
+Each row follows the four MIX dials from left to right.
+
+70  DEVIL'S BACKBONE     Gourd Banjo / Crypt Pad / Cave Wind / Low Drone
+71  THE HOLLER           Hollow Banjo / Mtn Dulcimer / Vielle / Wind
+72  WITCH OF BLACKWATER  Dusk Mandolin / Wraith / Frozen / Torch
+73  ABANDONED CHAPEL     Harmonium / Monks / Glass Choir / Bell
+74  BURIAL PROCESSION    War Horn / Dark Strings / Crypt Choir / Tomb Drums
+75  LAST LIGHT ON THE RIDGE    Mtn Dulcimer / Cloud Pad / Soft Flute / Gurdy Drone
+
+74 splits the keyboard. MIDI 36–47 plays Tomb Drums alone. MIDI 48–127
+plays the three pitched parts. MIDI 0–35 is silent. Start with kick 36,
+snare 38 and a held D and A (50 and 57). Keep ARP off for the split.
+
+The four modeled Appalachian strings each rotate through three takes
+at each picking strength, including when used in a layer. Try repeated
+eighth notes at velocity 70, then 95. Listen for changes in the attack.
+
+The full bank also raises the starting MIX levels on 60–65.
+Keep earlier versions alongside RC5 for existing projects.

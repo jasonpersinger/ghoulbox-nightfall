@@ -1,0 +1,30 @@
+GHOULBOX NIGHTFALL • RC5 PUBLIC BETA
+A dungeon/fantasy synth instrument for Decent Sampler
+
+Copyright © 2026 Jason Persinger / MESSYQUEST
+SPDX-License-Identifier: GPL-3.0-only
+
+Jason Persinger's original Nightfall contributions are released under the
+GNU General Public License, version 3 only, without warranty. This covers
+the original Nightfall code, instrument definitions, sounds, documentation
+and examples to the extent of the author's rights. See the accompanying
+license text. All third-party material retains its own terms and credits.
+
+This edition adapts the GHOULBOX / Felucca sound engine and artwork for a
+Decent Sampler library. Changes by Jason Persinger / MESSYQUEST, December
+2026, include new instrument mappings, custom interface and effects,
+four modeled plucked instruments with alternate attacks, and twelve
+four-part presets. The sample player is distributed separately.
+
+Felucca © 2026 Leo Kuroshita, Hügelton Instruments (GPL-3.0-only).
+See Credits/Felucca-Licensing.md in the instrument and src/LICENSING.md
+in the source archive for the upstream asset inventory and exceptions.
+Versilian Studios CC0 samples are listed in Attribution.txt. Those credits
+do not cover the Felucca drum material. DaisySP and Rings retain MIT
+notices, msfa retains its Apache-2.0 terms. Font licenses and credits
+are included in the source archive. The Decent Sampler name identifies
+the required player. This is an independent project.
+
+Download the full .dslibrary and the matching source archive together at
+https://ghoulbox-nightfall.jason-persinger.chatgpt.site/
+Keep the source bundle alongside the instrument when mirroring this release.
