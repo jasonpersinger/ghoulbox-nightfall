@@ -22,10 +22,10 @@ Keep older versions for existing projects. Try saving and reopening a test sessi
 
 ## Edit the instrument
 
-[Download the RC5 source kit](Nightfall-RC5-Source.zip) and follow the [build instructions](BUILD.txt). The archive matches the source kit on itch.io. GitHub’s **Download ZIP** contains the project files and source kit. The full sample bank comes from itch.io and is required for a rebuild.
+[Download the RC5 source kit](Nightfall-RC5-Source.zip) and follow the [build instructions](BUILD.txt). The [rc5 folder](rc5/) previews the scripts. Extract the full source kit for the required restoration files, fonts and upstream code. The archive matches the source kit on itch.io. GitHub’s **Download ZIP** contains the project files and source kit. The full sample bank comes from itch.io and is required for a rebuild.
 
-- Edit `rc5/scenes.json` for layer levels, sounds and effects.
-- See `rc5/takes.py` for the plucked instruments and `rc5/build.py` for the library assembly.
+- Edit [`rc5/scenes.json`](rc5/scenes.json) for layer levels, sounds and effects.
+- See [`rc5/takes.py`](rc5/takes.py) for the plucked instruments and [`rc5/build.py`](rc5/build.py) for the library assembly.
 - Read [RC5 changes](changes.txt), [checks and limitations](Review.txt) and [SHA-256 checksums](SHA256SUMS.txt).
 
 ## Beta feedback
