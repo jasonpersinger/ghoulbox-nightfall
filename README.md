@@ -1,37 +1,37 @@
 # GHOULBOX Nightfall
 
-A free dungeon/fantasy synth instrument for **Decent Sampler** · RC5 public beta
+[Download the RC5 public beta on itch.io (336 MB)](https://messyquest.itch.io/ghoulbox-nightfall) · [Player’s guide](GHOULBOX-Nightfall-RC5-Players-Guide.pdf) · [Project page](https://ghoulbox.messy.quest/nightfall/)
 
-**[Download the playable library on itch.io](https://messyquest.itch.io/ghoulbox-nightfall)** · [Player’s guide](GHOULBOX-Nightfall-RC5-Players-Guide.pdf) · [Project page](https://ghoulbox.messy.quest/nightfall/)
+GHOULBOX Nightfall is a free dungeon/fantasy synth instrument for Decent Sampler. It runs without FM-1 hardware.
+
+The library has 75 presets in 11 categories, including two drum kits and 12 mixes with four layers each. RC5 adds six mixes and changes how the modeled banjos, mountain dulcimer and mandolin play repeated notes. At each picking strength, the instrument cycles through three attacks.
+
+The Space page has four reverb settings (Room, Spring, Hall and Cathedral). The library also includes chorus, delay, modulation and an arpeggiator.
 
 ![Illustration of the Nightfall Home panel](Home-illustration.png)
 
-Start with **06 Crypt Pad** for a sustained chord. For a darker Appalachian sound, open **Nightfall Layers → 70 Devil’s Backbone**. Hold a low D and fade the banjo down on MIX until you can hear the cave wind. Bring the banjo back up for the melody.
+## Installation
 
-- 75 presets in 11 categories, including 12 four-part mixes and two drum kits
-- Two modeled banjos, mountain dulcimer and mandolin with three variations per picking strength
-- Room, Spring, Hall and Cathedral reverb, plus chorus, delay, modulation and an arpeggiator
+1. Install [Decent Sampler](https://www.decentsamples.com/product/decent-sampler-plugin/) 1.27 or later.
+2. Extract the ZIP from itch.io once. Leave `GHOULBOX-Nightfall-RC5.dslibrary` intact.
+3. In Decent Sampler, choose **File → Load** and select the library. On iPhone or iPad, you can also share it from Files to Decent Sampler.
 
-## Play it
+Keep earlier versions for projects that use them. Before switching a project to RC5, save a copy and check that it reopens with your settings intact.
 
-1. Install [Decent Sampler](https://www.decentsamples.com/product/decent-sampler-plugin/) 1.27 or later. No FM-1 hardware is needed.
-2. Download the **336 MB ZIP from itch.io**. Extract it once and leave the `.dslibrary` intact.
-3. Choose **File → Load** in Decent Sampler. On iPhone or iPad you can also share the library from Files to Decent Sampler.
+## Building from source
 
-Keep older versions for existing projects. Try saving and reopening a test session before using the beta in a mix.
+The [itch.io download](https://messyquest.itch.io/ghoulbox-nightfall) includes both files you need for a rebuild. Extract `Nightfall-RC5-Source.zip`, copy the full `.dslibrary` into the extracted project’s `out/` folder, then follow the [build instructions](BUILD.txt).
 
-## Edit the instrument
+The [source kit on GitHub](Nightfall-RC5-Source.zip) is identical to the one on itch.io. Only the itch.io download includes the sample bank.
 
-[Download the RC5 source kit](Nightfall-RC5-Source.zip) and follow the [build instructions](BUILD.txt). The [rc5 folder](rc5/) previews the scripts. Extract the full source kit for the required restoration files, fonts and upstream code. The archive matches the source kit on itch.io. GitHub’s **Download ZIP** contains the project files and source kit. The full sample bank comes from itch.io and is required for a rebuild.
+You can browse the [RC5 scripts](rc5/) here. [scenes.json](rc5/scenes.json) defines the layers, levels and effects for the new mixes. [takes.py](rc5/takes.py) generates the plucked string samples. [build.py](rc5/build.py) assembles the library.
 
-- Edit [`rc5/scenes.json`](rc5/scenes.json) for layer levels, sounds and effects.
-- See [`rc5/takes.py`](rc5/takes.py) for the plucked instruments and [`rc5/build.py`](rc5/build.py) for the library assembly.
-- Read [RC5 changes](changes.txt), [checks and limitations](Review.txt) and [SHA-256 checksums](SHA256SUMS.txt).
+[RC5 changes](changes.txt) · [Test results and limitations](Review.txt) · [SHA-256 checksums](SHA256SUMS.txt)
 
-## Beta feedback
+## Reporting a bug
 
-[Open an issue](https://github.com/jasonpersinger/ghoulbox-nightfall/issues/new) with your device, operating system, Decent Sampler version, host, preset number and steps to reproduce the problem. Reports about loops, Space controls and session recall are especially useful.
+If a loop clicks, a Space control sticks or a session loses its settings, [open an issue](https://github.com/jasonpersinger/ghoulbox-nightfall/issues/new). Include the preset number, what you did and what happened. Please list your device, operating system, Decent Sampler version and host app.
 
 ## Credits and license
 
-Jason Persinger / MESSYQUEST. Based on Felucca by Leo Kuroshita, Hügelton Instruments. Original Nightfall contributions are [GPL-3.0-only](LICENSE). Third-party material retains its own terms. See [notices](NOTICE.txt) and `src/LICENSING.md` inside the source kit. Keep the source and notices with the instrument when redistributing.
+GHOULBOX by Jason Persinger / MESSYQUEST, based on Felucca by Leo Kuroshita, Hügelton Instruments. Original Nightfall contributions use [GPL-3.0-only](LICENSE). Third-party material keeps its own license terms. See [NOTICE.txt](NOTICE.txt) and `src/LICENSING.md` in the source kit. If you redistribute the instrument, include the source and notices.
